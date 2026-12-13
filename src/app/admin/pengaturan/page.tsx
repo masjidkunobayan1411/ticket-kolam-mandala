@@ -3,7 +3,7 @@
 import React, { useCallback, useEffect, useState } from "react";
 import { AlertCircle, CheckCircle2, Save, Upload } from "lucide-react";
 import { AdminShell } from "@/components/admin/AdminShell";
-import { DEFAULT_POOL_PHOTO_URL } from "@/lib/brand";
+import { DEFAULT_HERO_VIDEO_URL, DEFAULT_POOL_PHOTO_URL } from "@/lib/brand";
 import { clearClientPublicConfigCache } from "@/lib/client-cache";
 import { hasPermission } from "@/lib/permissions";
 import { DEFAULT_TICKET_PRICES } from "@/lib/ticket-pricing";
@@ -51,6 +51,11 @@ const SETTING_META: Array<{
   },
   { key: "logo_url", label: "URL Logo Kolam Mandala", help: "Tautan gambar logo resmi (opsional)." },
   { key: "pool_photo_url", label: "URL Foto Kolam Renang", help: "Tautan foto kolam renang untuk halaman utama (opsional)." },
+  {
+    key: "hero_video_url",
+    label: "URL Hero Video (Latar Belakang Beranda)",
+    help: "Tautan video MP4 latar belakang di bagian atas halaman utama (default: /videos/hero-vidio.mp4).",
+  },
   { key: "contact_info", label: "Informasi Kontak Pengelola", help: "Ditampilkan di footer jika diisi (opsional)." },
   {
     key: "payment_expiry_minutes_cash",
@@ -105,6 +110,7 @@ export default function AdminPengaturanPage() {
         ticket_price_general_adult: String(DEFAULT_TICKET_PRICES.general_adult),
         ticket_price_general_child: String(DEFAULT_TICKET_PRICES.general_child),
         pool_photo_url: DEFAULT_POOL_PHOTO_URL,
+        hero_video_url: DEFAULT_HERO_VIDEO_URL,
       };
       for (const s of json.data) {
         if (s.setting_value != null && String(s.setting_value).trim() !== "") {
