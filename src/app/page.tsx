@@ -18,7 +18,7 @@ import { usePublicConfig } from "@/components/visitor/PublicConfigProvider";
 import { TicketPurchaseForm } from "@/components/visitor/TicketPurchaseForm";
 import { VisitorFooter } from "@/components/visitor/VisitorFooter";
 import { VisitorHeader } from "@/components/visitor/VisitorHeader";
-import { resolvePoolPhotoUrl } from "@/lib/brand";
+import { resolveHeroVideoUrl, resolvePoolPhotoUrl } from "@/lib/brand";
 
 export default function HomePage() {
   const router = useRouter();
@@ -33,6 +33,7 @@ export default function HomePage() {
     "Nikmati kesegaran alami di Desa Bayan, Lombok Utara dengan pemesanan tiket tanpa akun dan tanpa data pribadi.";
   const operatingHours = config?.settings?.operating_hours || "";
   const poolPhotoUrl = resolvePoolPhotoUrl(config?.settings?.pool_photo_url);
+  const heroVideoUrl = resolveHeroVideoUrl(config?.settings?.hero_video_url);
 
   useEffect(() => {
     const videoEl = heroVideoRef.current;
@@ -73,7 +74,7 @@ export default function HomePage() {
           <div className="absolute inset-0" aria-hidden="true">
             <video
               ref={heroVideoRef}
-              src="/videos/hero-vidio.mp4"
+              src={heroVideoUrl}
               poster={poolPhotoUrl || undefined}
               width={1280}
               height={720}
