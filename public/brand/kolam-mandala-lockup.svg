@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 380" width="1040" height="380" fill="none">
+  <!-- Kolam Mandala Horizontal Brand Lockup - Natural Serenity Vector -->
+  <rect width="1040" height="380" rx="28" fill="#F7F5EF"/>
+  <rect x="14" y="14" width="1012" height="352" rx="20" stroke="#DCE2DC" stroke-width="2" fill="none"/>
+
+  <!-- Mandala Emblem on Left (scaled cleanly around 190,190) -->
+  <g transform="translate(46, 34) scale(0.78)">
+    <circle cx="200" cy="200" r="178" stroke="#C4A46B" stroke-width="2.5" fill="none"/>
+    <circle cx="200" cy="200" r="152" stroke="#174B4B" stroke-width="4" fill="none"/>
+
+    <g fill="#C4A46B">
+      <circle cx="200" cy="35" r="3.5" transform="rotate(0 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(22.5 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(45 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(67.5 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(90 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(112.5 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(135 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(157.5 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(180 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(202.5 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(225 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(247.5 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(270 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(292.5 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(315 200 200)"/>
+      <circle cx="200" cy="35" r="3.5" transform="rotate(337.5 200 200)"/>
+    </g>
+
+    <g fill="#A7B7A0" stroke="#244B3C" stroke-width="1.5">
+      <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(22.5 200 200)"/>
+      <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(67.5 200 200)"/>
+      <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(112.5 200 200)"/>
+      <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(157.5 200 200)"/>
+      <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(202.5 200 200)"/>
+      <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(247.5 200 200)"/>
+      <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(292.5 200 200)"/>
+      <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(337.5 200 200)"/>
+    </g>
+
+    <g fill="#174B4B" stroke="#F7F5EF" stroke-width="2">
+      <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(0 200 200)"/>
+      <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(45 200 200)"/>
+      <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(90 200 200)"/>
+      <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(135 200 200)"/>
+      <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(180 200 200)"/>
+      <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(225 200 200)"/>
+      <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(270 200 200)"/>
+      <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(315 200 200)"/>
+    </g>
+
+    <g stroke="#C4A46B" stroke-width="1.6" stroke-linecap="round">
+      <path d="M200 72 L200 124" transform="rotate(0 200 200)"/>
+      <path d="M200 72 L200 124" transform="rotate(45 200 200)"/>
+      <path d="M200 72 L200 124" transform="rotate(90 200 200)"/>
+      <path d="M200 72 L200 124" transform="rotate(135 200 200)"/>
+      <path d="M200 72 L200 124" transform="rotate(180 200 200)"/>
+      <path d="M200 72 L200 124" transform="rotate(225 200 200)"/>
+      <path d="M200 72 L200 124" transform="rotate(270 200 200)"/>
+      <path d="M200 72 L200 124" transform="rotate(315 200 200)"/>
+    </g>
+
+    <circle cx="200" cy="200" r="70" fill="#F7F5EF" stroke="#C4A46B" stroke-width="3"/>
+    <circle cx="200" cy="200" r="62" fill="#FFFFFF" stroke="#174B4B" stroke-width="2"/>
+
+    <path d="M200 156 C209 170 220 183 220 195 C220 206 211 215 200 215 C189 215 180 206 180 195 C180 183 191 170 200 156 Z" fill="#174B4B"/>
+    <path d="M196 184 C193 189 192 195 194 200" stroke="#F7F5EF" stroke-width="2.5" stroke-linecap="round"/>
+
+    <path d="M156 222 C170 229 185 229 200 222 C215 215 230 215 244 222" stroke="#244B3C" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M166 234 C178 240 189 240 200 234 C211 228 222 228 234 234" stroke="#174B4B" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M180 245 C193 249 207 249 220 245" stroke="#C4A46B" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Vertical Gold Divider -->
+  <line x1="398" y1="88" x2="398" y2="292" stroke="#C4A46B" stroke-width="2"/>
+
+  <!-- Wordmark & Tagline -->
+  <text x="444" y="138" fill="#244B3C" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="6">
+    NATURAL SPRING SANCTUARY
+  </text>
+  <text x="442" y="210" fill="#174B4B" font-family="Georgia, 'Playfair Display', serif" font-size="56" font-weight="700" letter-spacing="4">
+    KOLAM MANDALA
+  </text>
+  <rect x="444" y="232" width="140" height="3" rx="1.5" fill="#C4A46B"/>
+  <text x="444" y="268" fill="#58645E" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="3.5">
+    DESA BAYAN • LOMBOK UTARA
+  </text>
+</svg>

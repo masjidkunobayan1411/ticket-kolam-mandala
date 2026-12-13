@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" fill="none">
+  <!-- Kolam Mandala Emblem - Natural Serenity Vector (Canva Editable Colors) -->
+
+  <!-- Outer Champagne Gold Halo Ring -->
+  <circle cx="200" cy="200" r="178" stroke="#C4A46B" stroke-width="2.5" fill="none"/>
+  <circle cx="200" cy="200" r="152" stroke="#174B4B" stroke-width="4" fill="none"/>
+
+  <!-- 16 Sacred Mandala Perimeter Beads -->
+  <g fill="#C4A46B">
+    <circle cx="200" cy="35" r="3.5" transform="rotate(0 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(22.5 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(45 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(67.5 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(90 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(112.5 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(135 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(157.5 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(180 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(202.5 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(225 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(247.5 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(270 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(292.5 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(315 200 200)"/>
+    <circle cx="200" cy="35" r="3.5" transform="rotate(337.5 200 200)"/>
+  </g>
+
+  <!-- Secondary Botanical Leaf Ring (8 Interleaved Sage & Forest Leaves) -->
+  <g fill="#A7B7A0" stroke="#244B3C" stroke-width="1.5">
+    <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(22.5 200 200)"/>
+    <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(67.5 200 200)"/>
+    <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(112.5 200 200)"/>
+    <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(157.5 200 200)"/>
+    <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(202.5 200 200)"/>
+    <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(247.5 200 200)"/>
+    <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(292.5 200 200)"/>
+    <path d="M200 62 C216 92 216 122 200 144 C184 122 184 92 200 62 Z" transform="rotate(337.5 200 200)"/>
+  </g>
+
+  <!-- Primary 8-Fold Sacred Lotus Mandala Petals (Deep Teal) -->
+  <g fill="#174B4B" stroke="#F7F5EF" stroke-width="2">
+    <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(0 200 200)"/>
+    <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(45 200 200)"/>
+    <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(90 200 200)"/>
+    <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(135 200 200)"/>
+    <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(180 200 200)"/>
+    <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(225 200 200)"/>
+    <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(270 200 200)"/>
+    <path d="M200 54 C224 88 224 124 200 148 C176 124 176 88 200 54 Z" transform="rotate(315 200 200)"/>
+  </g>
+
+  <!-- Inner Golden Petal Veins -->
+  <g stroke="#C4A46B" stroke-width="1.6" stroke-linecap="round">
+    <path d="M200 72 L200 124" transform="rotate(0 200 200)"/>
+    <path d="M200 72 L200 124" transform="rotate(45 200 200)"/>
+    <path d="M200 72 L200 124" transform="rotate(90 200 200)"/>
+    <path d="M200 72 L200 124" transform="rotate(135 200 200)"/>
+    <path d="M200 72 L200 124" transform="rotate(180 200 200)"/>
+    <path d="M200 72 L200 124" transform="rotate(225 200 200)"/>
+    <path d="M200 72 L200 124" transform="rotate(270 200 200)"/>
+    <path d="M200 72 L200 124" transform="rotate(315 200 200)"/>
+  </g>
+
+  <!-- Central Spring Medallion -->
+  <circle cx="200" cy="200" r="70" fill="#F7F5EF" stroke="#C4A46B" stroke-width="3"/>
+  <circle cx="200" cy="200" r="62" fill="#FFFFFF" stroke="#174B4B" stroke-width="2"/>
+
+  <!-- Sacred Water Droplet Heart -->
+  <path d="M200 156 C209 170 220 183 220 195 C220 206 211 215 200 215 C189 215 180 206 180 195 C180 183 191 170 200 156 Z" fill="#174B4B"/>
+  <path d="M196 184 C193 189 192 195 194 200" stroke="#F7F5EF" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Tranquil Pool Ripples -->
+  <path d="M156 222 C170 229 185 229 200 222 C215 215 230 215 244 222" stroke="#244B3C" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M166 234 C178 240 189 240 200 234 C211 228 222 228 234 234" stroke="#174B4B" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M180 245 C193 249 207 249 220 245" stroke="#C4A46B" stroke-width="2.4" stroke-linecap="round"/>
+</svg>
