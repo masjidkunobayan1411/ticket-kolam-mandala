@@ -18,6 +18,7 @@ const PUBLIC_SETTING_KEYS = new Set([
   "operating_hours",
   "logo_url",
   "pool_photo_url",
+  "hero_video_url",
   "qris_image_url",
   "qris_merchant_name",
   "contact_info",
