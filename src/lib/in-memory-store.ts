@@ -156,6 +156,7 @@ function createInitialState(): StoreState {
     ["operating_hours", ""],
     ["logo_url", "/brand/kolam-mandala-logo.png"],
     ["pool_photo_url", "/images/kolam-mandala-pool.jpg"],
+    ["hero_video_url", "/videos/hero-vidio.mp4"],
     ["qris_image_url", ""],
     ["qris_merchant_name", ""],
     ["contact_info", ""],
