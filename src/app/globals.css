@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-teal: #0B4D70;
+  --color-forest-green: #083A56;
+  --color-sage-green: #A9D2E8;
+  --color-sage-tint: #E8F2F8;
+  --color-warm-ivory: #F4F8FB;
+  --color-soft-white: #FFFFFF;
+  --color-champagne-gold: #C4A46B;
+  --color-charcoal: #162633;
+  --color-muted-slate: #4B6273;
+  --color-outline-subtle: #D6E4EE;
+  --color-outline: #B8CFE0;
+  --color-error: #BA1A1A;
+}
+
+@layer base {
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  body {
+    background-color: #F4F8FB;
+    color: #162633;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  a[href],
+  button:not(:disabled),
+  summary,
+  select:not(:disabled),
+  label[for],
+  input[type="checkbox"]:not(:disabled),
+  input[type="radio"]:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="tab"]:not([aria-disabled="true"]),
+  [role="switch"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  select:disabled,
+  input:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0B4D70;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.shadow-serenity {
+  box-shadow: 0 8px 24px -4px rgba(11, 77, 112, 0.09);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  .print-card {
+    border: 1px solid #B8CFE0 !important;
+    box-shadow: none !important;
+  }
+}
